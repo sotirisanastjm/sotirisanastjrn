@@ -22,5 +22,5 @@ Pixel-perfect UI. Flawless responsiveness. Mobile to desktop.
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/nnst.dev-blue?style=flat-square)](https://nnst.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://linkedin.com/in/sotiris_anastasiadis)
+[![Website](https://img.shields.io/badge/nnst.dev-blue?style=flat-square)](https://anast.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/sotiris-anastasiadis/)
