@@ -1,26 +1,50 @@
-# Hey, I'm Sotirios 👋
+<div align="center">
 
-Frontend Developer in Athens, Greece. Building enterprise apps at Ernst and Young for 3 years.
+# Sotirios Anastasiadis
 
-Pixel-perfect UI. Flawless responsiveness. Mobile to desktop.
+**Frontend Developer** · Athens, Greece
 
-## Tech Stack
+<br>
 
-**Frontend:** Angular, React, TypeScript, Next.js  
-**Styling:** TailwindCSS, SCSS  
-**Backend:** .NET, C#  
-**Platform:** Sitecore XM  
+3 years building enterprise applications at **Ernst and Young**
 
-## Projects
+Sitecore XM · .NET · Angular
 
-| Project | Description |
-|---------|-------------|
-| [QuantumGiz](https://github.com/sotirisanastjrn/QuantumGiz) | Tech e-commerce store with React |
-| [Fetchly](https://github.com/sotirisanastjrn/Fetchly) | Next.js app pulling dev articles from Dev.to |
-| [AboutMe_v2](https://github.com/sotirisanastjrn/AboutMe_v2) | Personal portfolio in Angular |
-| [NexusChat](https://github.com/sotirisanastjrn/Thesis) | Decentralized AI chatbot with Sui blockchain (Thesis) |
+<br>
 
-## Connect
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Sitecore](https://img.shields.io/badge/Sitecore_XM-EB1F1F?style=flat-square&logo=sitecore&logoColor=white)
 
-[![Website](https://img.shields.io/badge/nnst.dev-blue?style=flat-square)](https://anast.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/sotiris-anastasiadis/)
+---
+
+### 🎓 Thesis · University of Macedonia
+
+**NexusChat** — Decentralized AI Chatbot
+
+React + .NET backend · SUI wallet authentication  
+Chat history stored on-chain as encrypted NFTs  
+No centralized database — users own their data
+
+[View Project →](https://github.com/sotirisanastjrn/Thesis)
+
+---
+
+### Projects
+
+[![QuantumGiz](https://img.shields.io/badge/QuantumGiz-React_E--commerce-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://github.com/sotirisanastjrn/QuantumGiz)
+
+[![Fetchly](https://img.shields.io/badge/Fetchly-Next.js_Article_Aggregator-000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/sotirisanastjrn/Fetchly)
+
+[![AboutMe_v2](https://img.shields.io/badge/AboutMe__v2-Angular_Portfolio-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://github.com/sotirisanastjrn/AboutMe_v2)
+
+---
+
+*In my free time, I build web apps*
+
+<br>
+
+[![Website](https://img.shields.io/badge/anast.dev-111?style=flat-square&logo=devbox&logoColor=white)](https://anast.dev/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sotiris-anastasiadis/)
+
+</div>
