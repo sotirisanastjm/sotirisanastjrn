@@ -43,8 +43,8 @@ No centralized database — users own their data
 
 <br>
 
-[![Website](https://img.shields.io/badge/anast.dev-111?style=flat-square&logo=devbox&logoColor=white)](https://anast.dev/)
+[![Website](https://img.shields.io/badge/anast.dev-111?style=for-the-badge&logo=devbox&logoColor=white)](https://anast.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sotiris-anastasiadis/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sotiris-anastasiadis/)
 
 </div>
