@@ -1,36 +1,26 @@
 # Hey, I'm Sotirios 👋
 
-Frontend Developer based in Athens, Greece. 3 years at Ernst and Young building enterprise applications with Sitecore XM, .NET & Angular.
+Frontend Developer in Athens, Greece. Building enterprise apps at Ernst and Young for 3 years.
 
-Finishing my degree in Applied Informatics at University of Macedonia.
+Pixel-perfect UI. Flawless responsiveness. Mobile to desktop.
 
-## What I work with
+## Tech Stack
 
-**Core:** Angular, TypeScript, React, Next.js  
-**Styling:** TailwindCSS, SCSS, CSS  
-**Backend:** .NET, C# (learning more)  
+**Frontend:** Angular, React, TypeScript, Next.js  
+**Styling:** TailwindCSS, SCSS  
+**Backend:** .NET, C#  
 **Platform:** Sitecore XM  
 
-Obsessed with pixel-perfect UI and seamless responsiveness from mobile to desktop.
+## Projects
 
-## Thesis Project
-
-**[NexusChat](https://github.com/sotirisanastjrn/Thesis)** - A decentralized ChatGPT wrapper built with React + .NET
-
-- Authentication via SUI blockchain wallets
-- Chat history & notes stored as encrypted NFTs in user wallets
-- No centralized database - users own their data
-- Cryptographic storage for privacy and portability across applications
-
-## Other Projects
-
-- **[AboutMe_v2](https://github.com/sotirisanastjrn/AboutMe_v2)** - Personal portfolio built with Angular
-- **[QuantumGiz](https://github.com/sotirisanastjrn/QuantumGiz)** - Tech e-commerce store with React
-- **[Fetchly](https://github.com/sotirisanastjrn/Fetchly)** - Next.js app fetching dev articles from Dev.to
-
-In my free time, I love building web applications.
+| Project | Description |
+|---------|-------------|
+| [QuantumGiz](https://github.com/sotirisanastjrn/QuantumGiz) | Tech e-commerce store with React |
+| [Fetchly](https://github.com/sotirisanastjrn/Fetchly) | Next.js app pulling dev articles from Dev.to |
+| [AboutMe_v2](https://github.com/sotirisanastjrn/AboutMe_v2) | Personal portfolio in Angular |
+| [NexusChat](https://github.com/sotirisanastjrn/Thesis) | Decentralized AI chatbot with Sui blockchain (Thesis) |
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/Website-nnst.dev-blue)](https://nnst.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sotiris__anastasiadis-0077B5)](https://linkedin.com/in/sotiris_anastasiadis)
+[![Website](https://img.shields.io/badge/nnst.dev-blue?style=flat-square)](https://nnst.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://linkedin.com/in/sotiris_anastasiadis)
